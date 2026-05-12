@@ -1,8 +1,8 @@
 import argparse
 import logging
 import sys
-from database import engine, init_db
-from sms_gateway import SMSGateway
+from .database import engine, init_db
+from .sms_gateway import SMSGateway
 from sqlalchemy import text
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')

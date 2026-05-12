@@ -3,9 +3,9 @@ import threading
 import time
 import schedule
 from fastapi import FastAPI
-from database import engine
+from .database import engine
 from sqlalchemy import text
-from pipeline import daily_pipeline, monitor_cycle
+from .pipeline import daily_pipeline, monitor_cycle
 
 app = FastAPI(title="CREAR CLOUD API (Free Tier)")
 
